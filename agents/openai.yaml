@@ -1,4 +1,4 @@
 interface:
-  display_name: "豌豆图文教程"
+  display_name: "豌豆图文教程助手"
   short_description: "把亲自做过的操作整理成短句配截图的飞书教程，提示词完整可复制"
   default_prompt: "使用 $wandou-tutorial-maker，把我实际操作的截图和结果整理成一篇飞书教程。"
